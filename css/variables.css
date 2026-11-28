@@ -1,0 +1,23 @@
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #f7f7f7;
+  --bg-bar: #0a0a0a;
+
+  --text-primary: #0a0a0a;
+  --text-secondary: #4a4a4a;
+  --text-muted: #7a7a7a;
+  --text-on-dark: #f5f5f5;
+  --text-muted-dark: #9a9a9a;
+
+  --border-light: #dcdcdc;
+  --border-dark: #0a0a0a;
+
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --container-max: 1120px;
+  --stage-max: 760px;
+  --gutter-page: clamp(1.25rem, 4vw, 3rem);
+  --gallery-gap: 12px;
+  --pixel-mini-gap: 8px;
+  --ease-tech: cubic-bezier(0.19, 1, 0.22, 1);
+}

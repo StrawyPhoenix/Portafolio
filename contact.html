@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CONTACT — STRAWY PHOENIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body data-page="contact">
+  <canvas id="ambient-bg-canvas" aria-hidden="true"></canvas>
+  <header id="global-navbar" class="site-header"></header>
+
+  <main class="main-container">
+    <section class="contact-standalone">
+      <h1 class="contact-heading" data-scramble="CONTACT">CONTACT</h1>
+      <p id="contact-subtitle" class="contact-sub"></p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="sender-name">NAME</label>
+          <input type="text" id="sender-name" name="name" placeholder="Tu nombre o estudio" required />
+        </div>
+
+        <div class="form-group">
+          <label for="sender-email">EMAIL</label>
+          <input type="email" id="sender-email" name="email" placeholder="nombre@dominio.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="project-discipline">DISCIPLINE</label>
+          <select id="project-discipline" name="discipline">
+            <option value="3D ART">3D ART</option>
+            <option value="2D ART">2D ART</option>
+            <option value="PIXEL ART">PIXEL ART</option>
+            <option value="MOTION GRAPHICS">MOTION GRAPHICS</option>
+            <option value="GRAPHIC DESIGN">GRAPHIC DESIGN</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="sender-message">MESSAGE</label>
+          <textarea id="sender-message" name="message" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-solid-black">SEND</button>
+        <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+
+      <div id="contact-direct-meta" class="contact-direct-meta"></div>
+    </section>
+  </main>
+
+  <footer id="global-footer" class="site-footer"></footer>
+
+  <script src="js/app-bundle.js"></script>
+  <script src="js/pages/contact.js"></script>
+</body>
+</html>

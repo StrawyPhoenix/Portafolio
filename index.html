@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STRAWY PHOENIX — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body data-page="home">
+  <!-- Ambient Background Motion Layer -->
+  <canvas id="ambient-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Global Top Black Bar Navigation -->
+  <header id="global-navbar" class="site-header"></header>
+
+  <main class="main-container">
+    <!-- Editorial White Hero Header -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero-title" data-scramble="PORTFOLIO">PORTFOLIO</h1>
+      <p id="hero-subtitle" class="hero-subtitle">CONCEPT ARTIST // VISUAL DEVELOPMENT</p>
+
+      <!-- Category Tabs Filter -->
+      <nav class="category-tabs-nav" aria-label="Categorías de portafolio" id="category-tabs">
+        <button type="button" class="tab-btn active" data-category="3D ART">3D ART</button>
+        <button type="button" class="tab-btn" data-category="2D ART">2D ART</button>
+        <button type="button" class="tab-btn" data-category="PIXEL ART">PIXEL ART</button>
+        <button type="button" class="tab-btn" data-category="MOTION GRAPHICS">MOTION GRAPHICS</button>
+        <button type="button" class="tab-btn" data-category="GRAPHIC DESIGN">GRAPHIC DESIGN</button>
+      </nav>
+    </section>
+
+    <!-- Single General Category/Project Heading ABOVE the Gallery (Static, no scramble animation) -->
+    <div id="category-general-header" class="category-general-header">
+      <h2 id="active-category-title" class="active-category-title">3D ART</h2>
+    </div>
+
+    <!-- Dynamic Category Gallery Container -->
+    <section id="gallery-stage" class="gallery-stage" aria-live="polite"></section>
+
+    <!-- Bottom Embedded Contact Block (Always visible across all tabs including 3D ART) -->
+    <section id="inline-contact-section" class="inline-contact-section">
+      <div class="inline-contact-inner">
+        <h2 class="inline-contact-title">CONTACT</h2>
+        <form id="inline-contact-form" class="inline-contact-form" novalidate>
+          <div class="inline-field">
+            <label for="inline-name">NAME</label>
+            <input type="text" id="inline-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="inline-field">
+            <label for="inline-email">EMAIL</label>
+            <input type="email" id="inline-email" name="email" placeholder="you@domain.com" required />
+          </div>
+          <div class="inline-field">
+            <label for="inline-message">MESSAGE</label>
+            <textarea id="inline-message" name="message" rows="3" placeholder="Project details..." required></textarea>
+          </div>
+          <button type="submit" class="btn-solid-black">SEND</button>
+          <p id="inline-form-feedback" class="form-feedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Inspection Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+  <!-- Global Black Footer -->
+  <footer id="global-footer" class="site-footer"></footer>
+
+  <script src="js/app-bundle.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

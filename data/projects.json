@@ -1,0 +1,539 @@
+{
+  "projects": [
+    {
+      "id": "3d-01",
+      "category": "3D ART",
+      "row": 1,
+      "isVideo": true,
+      "title": "CHARACTER SCULPT & LOOKDEV REEL",
+      "year": "2026",
+      "dimensions": "760x400px",
+      "tools": [
+        "Blender",
+        "ZBrush",
+        "Cycles"
+      ],
+      "description": "Estudio de expresión facial, iluminación cinematográfica y shaders estilizados en 3D.",
+      "imageUrl": "./assets/placeholders/3d-character-reel.svg"
+    },
+    {
+      "id": "3d-02a",
+      "category": "3D ART",
+      "row": 2,
+      "isVideo": false,
+      "title": "FINAL VALUE PASS",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Blender",
+        "Octane"
+      ],
+      "description": "Pase de iluminación atmosférica final en escala de grises.",
+      "imageUrl": "./assets/placeholders/split-final-value.svg"
+    },
+    {
+      "id": "3d-02b",
+      "category": "3D ART",
+      "row": 2,
+      "isVideo": false,
+      "title": "CLAY BLOCKOUT",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Blender"
+      ],
+      "description": "Geometría base en arcilla gris sin texturas.",
+      "imageUrl": "./assets/placeholders/split-clay-blockout.svg"
+    },
+    {
+      "id": "3d-03",
+      "category": "3D ART",
+      "row": 3,
+      "isVideo": false,
+      "title": "INTERIOR STUDIO // SCALING EFFORTLESSLY",
+      "year": "2025",
+      "dimensions": "760x380px",
+      "tools": [
+        "Blender",
+        "Photoshop"
+      ],
+      "description": "Composición arquitectónica interior con enfoque en escala modular y narrativa ambiental.",
+      "imageUrl": "./assets/placeholders/3d-interior-study.svg"
+    },
+    {
+      "id": "2d-01a",
+      "category": "2D ART",
+      "row": 1,
+      "isVideo": false,
+      "title": "URBAN DUSK // VALUE STUDY",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": "Estudio tonal de fachada urbana.",
+      "imageUrl": "./assets/placeholders/split-final-value.svg"
+    },
+    {
+      "id": "2d-01b",
+      "category": "2D ART",
+      "row": 1,
+      "isVideo": false,
+      "title": "URBAN DUSK // LINE & STRUCTURE",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": "Construcción estructural y valores claros.",
+      "imageUrl": "./assets/placeholders/split-clay-blockout.svg"
+    },
+    {
+      "id": "2d-02",
+      "category": "2D ART",
+      "row": 2,
+      "isVideo": false,
+      "title": "ATELIER CONCEPT // SCALING EFFORTLESSLY",
+      "year": "2026",
+      "dimensions": "760x380px",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": "Diseño de entorno interior con perspectiva de dos puntos.",
+      "imageUrl": "./assets/placeholders/2d-atelier-concept.svg"
+    },
+    {
+      "id": "2d-03",
+      "category": "2D ART",
+      "row": 3,
+      "isVideo": false,
+      "title": "CHARACTER & PROPS TURNAROUND",
+      "year": "2025",
+      "dimensions": "760x420px",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": "Hoja de personaje y accesorios ocupando el ancho proporcional completo.",
+      "imageUrl": "./assets/placeholders/2d-character-sheet.svg"
+    },
+    {
+      "id": "mg-01",
+      "category": "MOTION GRAPHICS",
+      "row": 1,
+      "isVideo": true,
+      "title": "CHARACTER ANIMATION TEST 01",
+      "year": "2026",
+      "dimensions": "760x380px",
+      "tools": [
+        "After Effects",
+        "Blender"
+      ],
+      "description": "Prueba de actuación facial, timing y cámara dinámica.",
+      "imageUrl": "./assets/placeholders/mg-reel-01.svg"
+    },
+    {
+      "id": "mg-02",
+      "category": "MOTION GRAPHICS",
+      "row": 2,
+      "isVideo": true,
+      "title": "KINETIC TYPOGRAPHY & HUD LOOP",
+      "year": "2026",
+      "dimensions": "760x380px",
+      "tools": [
+        "After Effects",
+        "Illustrator"
+      ],
+      "description": "Secuencia de gráficos en movimiento y retículas técnicas.",
+      "imageUrl": "./assets/placeholders/mg-reel-02.svg"
+    },
+    {
+      "id": "mg-03",
+      "category": "MOTION GRAPHICS",
+      "row": 3,
+      "isVideo": true,
+      "title": "PARALLAX ENVIRONMENT MOTION",
+      "year": "2025",
+      "dimensions": "760x380px",
+      "tools": [
+        "After Effects",
+        "Photoshop"
+      ],
+      "description": "Proyección 2.5D de arte conceptual con partículas atmosféricas.",
+      "imageUrl": "./assets/placeholders/mg-parallax.svg"
+    },
+    {
+      "id": "gd-01a",
+      "category": "GRAPHIC DESIGN",
+      "row": 1,
+      "isVideo": false,
+      "title": "EDITORIAL GRID // DARK",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Illustrator",
+        "InDesign"
+      ],
+      "description": "Sistema editorial sobre fondo oscuro.",
+      "imageUrl": "./assets/placeholders/split-final-value.svg"
+    },
+    {
+      "id": "gd-01b",
+      "category": "GRAPHIC DESIGN",
+      "row": 1,
+      "isVideo": false,
+      "title": "EDITORIAL GRID // LIGHT",
+      "year": "2026",
+      "dimensions": "374x360px",
+      "tools": [
+        "Illustrator",
+        "InDesign"
+      ],
+      "description": "Sistema editorial sobre fondo claro.",
+      "imageUrl": "./assets/placeholders/split-clay-blockout.svg"
+    },
+    {
+      "id": "gd-02",
+      "category": "GRAPHIC DESIGN",
+      "row": 2,
+      "isVideo": false,
+      "title": "SCALING EFFORTLESSLY // POSTER",
+      "year": "2026",
+      "dimensions": "760x380px",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "description": "Cartel tipográfico y dirección visual para campaña de estudio.",
+      "imageUrl": "./assets/placeholders/gd-poster-02.svg"
+    },
+    {
+      "id": "gd-03",
+      "category": "GRAPHIC DESIGN",
+      "row": 3,
+      "isVideo": false,
+      "title": "STRAWY PHOENIX IDENTITY SPECIMEN",
+      "year": "2025",
+      "dimensions": "760x420px",
+      "tools": [
+        "Illustrator"
+      ],
+      "description": "Construcción geométrica de logotipo y sistema monocromático.",
+      "imageUrl": "./assets/placeholders/gd-identity-03.svg"
+    },
+    {
+      "id": "px-banner-01",
+      "category": "PIXEL ART",
+      "row": 1,
+      "layoutRole": "banner",
+      "isVideo": false,
+      "title": "LOFT SANCTUARY // PIXEL ENVIRONMENT",
+      "year": "2026",
+      "dimensions": "760x360px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Escenario pixel art panorámico con iluminación ambiental y proporción completa.",
+      "imageUrl": "./assets/placeholders/px-banner.svg"
+    },
+    {
+      "id": "px-main-01",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-featured",
+      "isVideo": false,
+      "title": "PIXEL FACADE STUDY 01",
+      "year": "2026",
+      "dimensions": "374x374px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Pieza principal de arquitectura pixel art alineada al bloque 3x3.",
+      "imageUrl": "./assets/placeholders/px-main-01.svg"
+    },
+    {
+      "id": "px-mini-01",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 01",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #01 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-01.svg"
+    },
+    {
+      "id": "px-mini-02",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 02",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #02 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-02.svg"
+    },
+    {
+      "id": "px-mini-03",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 03",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #03 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-03.svg"
+    },
+    {
+      "id": "px-mini-04",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 04",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #04 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-04.svg"
+    },
+    {
+      "id": "px-mini-05",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 05",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #05 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-05.svg"
+    },
+    {
+      "id": "px-mini-06",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 06",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #06 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-06.svg"
+    },
+    {
+      "id": "px-mini-07",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 07",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #07 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-07.svg"
+    },
+    {
+      "id": "px-mini-08",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 08",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #08 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-08.svg"
+    },
+    {
+      "id": "px-mini-09",
+      "category": "PIXEL ART",
+      "row": 2,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 09",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #09 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-09.svg"
+    },
+    {
+      "id": "px-main-02",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-featured",
+      "isVideo": false,
+      "title": "PIXEL FACADE STUDY 02",
+      "year": "2026",
+      "dimensions": "374x374px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Pieza principal de arquitectura pixel art alineada al bloque 3x3.",
+      "imageUrl": "./assets/placeholders/px-main-02.svg"
+    },
+    {
+      "id": "px-mini-10",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 10",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #10 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-10.svg"
+    },
+    {
+      "id": "px-mini-11",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 11",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #11 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-11.svg"
+    },
+    {
+      "id": "px-mini-12",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 12",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #12 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-12.svg"
+    },
+    {
+      "id": "px-mini-13",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 13",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #13 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-13.svg"
+    },
+    {
+      "id": "px-mini-14",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 14",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #14 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-14.svg"
+    },
+    {
+      "id": "px-mini-15",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 15",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #15 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-15.svg"
+    },
+    {
+      "id": "px-mini-16",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 16",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #16 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-16.svg"
+    },
+    {
+      "id": "px-mini-17",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 17",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #17 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-17.svg"
+    },
+    {
+      "id": "px-mini-18",
+      "category": "PIXEL ART",
+      "row": 3,
+      "layoutRole": "pixel-mini",
+      "isVideo": false,
+      "title": "TILE 18",
+      "year": "2026",
+      "dimensions": "120x120px",
+      "tools": [
+        "Aseprite"
+      ],
+      "description": "Módulo sprite #18 en cuadrícula 3x3.",
+      "imageUrl": "./assets/placeholders/px-mini-18.svg"
+    }
+  ]
+}

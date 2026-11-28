@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "STRAWY PHOENIX",
+    "logoUrl": "./assets/placeholders/logo-mark.svg",
+    "logoSvg": "<svg class='brand-logo-svg' width='26' height='26' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'><rect x='1.5' y='1.5' width='29' height='29' fill='#FFFFFF' stroke='#FFFFFF' stroke-width='1.5'/><path d='M8 24L16 8L24 24H19.5L16 16.5L12.5 24H8Z' fill='#0A0A0A'/><circle cx='16' cy='22.5' r='2' fill='#0A0A0A'/></svg>"
+  },
+  "hero": {
+    "title": "PORTFOLIO",
+    "subtitle": "CONCEPT ARTIST // VISUAL DEVELOPMENT"
+  },
+  "about": {
+    "heading": "BEHIND THE VISUALS",
+    "avatarUrl": "./assets/placeholders/avatar-concept.svg",
+    "bio": "Concept Artist multidisciplinario enfocado en narrativa visual, diseño de entornos, personajes y desarrollo gráfico. Mi flujo de trabajo integra bloqueo 3D, pintura digital 2D, pixel art y motion graphics para dar vida a mundos con identidad propia.",
+    "contactQuick": [
+      "Email: contact@strawyphoenix.art",
+      "Location: Remote / Worldwide"
+    ],
+    "education": [
+      "B.A. in Digital Art & Concept Design",
+      "Specialized Workshop: Environment & Lighting"
+    ],
+    "skills": [
+      "Environment Concept Art",
+      "Character & Prop Design",
+      "3D Blockout & Hard-Surface",
+      "Pixel Art & Sprite Animation",
+      "Motion Graphics & Branding"
+    ],
+    "software": [
+      "BLENDER",
+      "PHOTOSHOP",
+      "ASEPRITE",
+      "AFTER EFFECTS",
+      "ILLUSTRATOR",
+      "ZBRUSH"
+    ],
+    "achievements": [
+      {
+        "title": "FEATURED ARTIST",
+        "detail": "Concept Art Showcase 2025"
+      },
+      {
+        "title": "INDIE GAME CREDITS",
+        "detail": "Lead Visual Developer"
+      },
+      {
+        "title": "ARTBOOK SELECTION",
+        "detail": "Monochrome Worlds Vol. II"
+      }
+    ],
+    "experience": [
+      {
+        "role": "LEAD CONCEPT ARTIST — FREELANCE",
+        "period": "2023 — PRESENT",
+        "summary": "Desarrollo de key frames, diseño de personajes, escenarios y sistemas visuales para estudios independientes y proyectos audiovisuales."
+      },
+      {
+        "role": "VISUAL DEVELOPER & MOTION DESIGNER",
+        "period": "2021 — 2023",
+        "summary": "Creación de piezas de arte conceptual 2D/3D, animaciones HUD y dirección gráfica."
+      }
+    ]
+  },
+  "contact": {
+    "subtitle": "Disponible para proyectos de Concept Art, ilustración, pixel art, motion graphics y diseño gráfico.",
+    "email": "contact@strawyphoenix.art"
+  },
+  "socials": [
+    {
+      "label": "ARTSTATION",
+      "url": "https://www.artstation.com"
+    },
+    {
+      "label": "BEHANCE",
+      "url": "https://www.behance.net"
+    },
+    {
+      "label": "INSTAGRAM",
+      "url": "https://www.instagram.com"
+    },
+    {
+      "label": "LINKEDIN",
+      "url": "https://www.linkedin.com"
+    }
+  ]
+}
