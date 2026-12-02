@@ -22,7 +22,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const tabButtons = document.querySelectorAll(".tab-btn");
 
   async function renderCategoryTab(categoryName) {
-    // Static update for the general project/category title (no scramble animation)
     if (activeCategoryTitle) {
       activeCategoryTitle.textContent = categoryName;
     }
@@ -69,7 +68,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         }
       });
 
-    // Always keep the embedded CONTACT section visible at the bottom (including in 3D ART)
     if (inlineContact) {
       inlineContact.style.display = "block";
     }
@@ -95,10 +93,17 @@ document.addEventListener("DOMContentLoaded", async () => {
         inlineFeedback.textContent = "PLEASE COMPLETE ALL FIELDS.";
         return;
       }
+
+      const submitBtn = inlineForm.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
       inlineFeedback.textContent = "TRANSMITTING...";
-      const res = await SiteService.submitContactForm(data);
+
+      const accessKey = siteConfig.web3forms && siteConfig.web3forms.accessKey;
+      const res = await Web3FormsService.submit(inlineForm, data, accessKey);
+
       inlineFeedback.textContent = res.message;
-      inlineForm.reset();
+      if (res.ok) inlineForm.reset();
+      if (submitBtn) submitBtn.disabled = false;
     });
   }
 

@@ -130,7 +130,8 @@
   background-color: #f4f4f4;
 }
 
-.project-image {
+.project-image,
+.project-video-preview {
   width: 100%;
   height: auto;
   display: block;
@@ -149,21 +150,37 @@
 
 .play-indicator {
   position: absolute;
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
-  background-color: #0a0a0a;
+  background-color: rgba(10, 10, 10, 0.88);
+  border: 1.5px solid #ffffff;
   color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   pointer-events: none;
-  transition: transform 0.2s var(--ease-tech);
+  transition: transform 0.2s var(--ease-tech), background-color 0.2s var(--ease-tech);
 }
 
 .project-card:hover .play-indicator {
   transform: scale(1.1);
+  background-color: #0a0a0a;
+}
+
+.video-badge-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 0.2rem 0.45rem;
+  background-color: rgba(10, 10, 10, 0.85);
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  pointer-events: none;
 }
 
 .inline-contact-section {

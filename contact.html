@@ -22,6 +22,8 @@
       <p id="contact-subtitle" class="contact-sub"></p>
 
       <form id="contact-form" class="contact-form" novalidate>
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
+
         <div class="form-group">
           <label for="sender-name">NAME</label>
           <input type="text" id="sender-name" name="name" placeholder="Tu nombre o estudio" required />
@@ -48,6 +50,8 @@
           <textarea id="sender-message" name="message" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
         </div>
 
+        <div class="h-captcha" data-captcha="true" data-theme="light"></div>
+
         <button type="submit" class="btn-solid-black">SEND</button>
         <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
       </form>
@@ -58,6 +62,8 @@
 
   <footer id="global-footer" class="site-footer"></footer>
 
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="js/services/web3forms-service.js"></script>
   <script src="js/app-bundle.js"></script>
   <script src="js/pages/contact.js"></script>
 </body>

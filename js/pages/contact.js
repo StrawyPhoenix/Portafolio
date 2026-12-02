@@ -33,10 +33,17 @@ document.addEventListener("DOMContentLoaded", async () => {
       feedback.textContent = "ERROR // PLEASE COMPLETE ALL FIELDS.";
       return;
     }
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
     feedback.textContent = "TRANSMITTING...";
-    const res = await SiteService.submitContactForm(payload);
+
+    const accessKey = config.web3forms && config.web3forms.accessKey;
+    const res = await Web3FormsService.submit(form, payload, accessKey);
+
     feedback.textContent = res.message;
-    form.reset();
+    if (res.ok) form.reset();
+    if (submitBtn) submitBtn.disabled = false;
   });
 
   bindScrambleTriggers();

@@ -8,8 +8,7 @@ const API_CONFIG = {
   ENDPOINTS: {
     SITE_CONFIG: "/site-config",
     LOGO: "/site-config/logo",
-    PROJECTS: "/projects",
-    CONTACT: "/contact"
+    PROJECTS: "/projects"
   },
   MOCK_PATHS: {
     SITE_CONFIG: "./data/site-config.json",
@@ -17,23 +16,13 @@ const API_CONFIG = {
   }
 };
 
-const FALLBACK_SITE_CONFIG = {"brand": {"name": "STRAWY PHOENIX", "logoUrl": "./assets/placeholders/logo-mark.svg", "logoSvg": "<svg class='brand-logo-svg' width='26' height='26' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'><rect x='1.5' y='1.5' width='29' height='29' fill='#FFFFFF' stroke='#FFFFFF' stroke-width='1.5'/><path d='M8 24L16 8L24 24H19.5L16 16.5L12.5 24H8Z' fill='#0A0A0A'/><circle cx='16' cy='22.5' r='2' fill='#0A0A0A'/></svg>"}, "hero": {"title": "PORTFOLIO", "subtitle": "CONCEPT ARTIST // VISUAL DEVELOPMENT"}, "about": {"heading": "BEHIND THE VISUALS", "avatarUrl": "./assets/placeholders/avatar-concept.svg", "bio": "Concept Artist multidisciplinario enfocado en narrativa visual, diseño de entornos, personajes y desarrollo gráfico. Mi flujo de trabajo integra bloqueo 3D, pintura digital 2D, pixel art y motion graphics para dar vida a mundos con identidad propia.", "contactQuick": ["Email: contact@strawyphoenix.art", "Location: Remote / Worldwide"], "education": ["B.A. in Digital Art & Concept Design", "Specialized Workshop: Environment & Lighting"], "skills": ["Environment Concept Art", "Character & Prop Design", "3D Blockout & Hard-Surface", "Pixel Art & Sprite Animation", "Motion Graphics & Branding"], "software": ["BLENDER", "PHOTOSHOP", "ASEPRITE", "AFTER EFFECTS", "ILLUSTRATOR", "ZBRUSH"], "achievements": [{"title": "FEATURED ARTIST", "detail": "Concept Art Showcase 2025"}, {"title": "INDIE GAME CREDITS", "detail": "Lead Visual Developer"}, {"title": "ARTBOOK SELECTION", "detail": "Monochrome Worlds Vol. II"}], "experience": [{"role": "LEAD CONCEPT ARTIST — FREELANCE", "period": "2023 — PRESENT", "summary": "Desarrollo de key frames, diseño de personajes, escenarios y sistemas visuales para estudios independientes y proyectos audiovisuales."}, {"role": "VISUAL DEVELOPER & MOTION DESIGNER", "period": "2021 — 2023", "summary": "Creación de piezas de arte conceptual 2D/3D, animaciones HUD y dirección gráfica."}]}, "contact": {"subtitle": "Disponible para proyectos de Concept Art, ilustración, pixel art, motion graphics y diseño gráfico.", "email": "contact@strawyphoenix.art"}, "socials": [{"label": "ARTSTATION", "url": "https://www.artstation.com"}, {"label": "BEHANCE", "url": "https://www.behance.net"}, {"label": "INSTAGRAM", "url": "https://www.instagram.com"}, {"label": "LINKEDIN", "url": "https://www.linkedin.com"}]};
-const FALLBACK_PROJECTS_DATA = {"projects": [{"id": "3d-01", "category": "3D ART", "row": 1, "isVideo": true, "title": "CHARACTER SCULPT & LOOKDEV REEL", "year": "2026", "dimensions": "760x400px", "tools": ["Blender", "ZBrush", "Cycles"], "description": "Estudio de expresión facial, iluminación cinematográfica y shaders estilizados en 3D.", "imageUrl": "./assets/placeholders/3d-character-reel.svg"}, {"id": "3d-02a", "category": "3D ART", "row": 2, "isVideo": false, "title": "FINAL VALUE PASS", "year": "2026", "dimensions": "374x360px", "tools": ["Blender", "Octane"], "description": "Pase de iluminación atmosférica final en escala de grises.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "3d-02b", "category": "3D ART", "row": 2, "isVideo": false, "title": "CLAY BLOCKOUT", "year": "2026", "dimensions": "374x360px", "tools": ["Blender"], "description": "Geometría base en arcilla gris sin texturas.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "3d-03", "category": "3D ART", "row": 3, "isVideo": false, "title": "INTERIOR STUDIO // SCALING EFFORTLESSLY", "year": "2025", "dimensions": "760x380px", "tools": ["Blender", "Photoshop"], "description": "Composición arquitectónica interior con enfoque en escala modular y narrativa ambiental.", "imageUrl": "./assets/placeholders/3d-interior-study.svg"}, {"id": "2d-01a", "category": "2D ART", "row": 1, "isVideo": false, "title": "URBAN DUSK // VALUE STUDY", "year": "2026", "dimensions": "374x360px", "tools": ["Photoshop"], "description": "Estudio tonal de fachada urbana.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "2d-01b", "category": "2D ART", "row": 1, "isVideo": false, "title": "URBAN DUSK // LINE & STRUCTURE", "year": "2026", "dimensions": "374x360px", "tools": ["Photoshop"], "description": "Construcción estructural y valores claros.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "2d-02", "category": "2D ART", "row": 2, "isVideo": false, "title": "ATELIER CONCEPT // SCALING EFFORTLESSLY", "year": "2026", "dimensions": "760x380px", "tools": ["Photoshop"], "description": "Diseño de entorno interior con perspectiva de dos puntos.", "imageUrl": "./assets/placeholders/2d-atelier-concept.svg"}, {"id": "2d-03", "category": "2D ART", "row": 3, "isVideo": false, "title": "CHARACTER & PROPS TURNAROUND", "year": "2025", "dimensions": "760x420px", "tools": ["Photoshop"], "description": "Hoja de personaje y accesorios ocupando el ancho proporcional completo.", "imageUrl": "./assets/placeholders/2d-character-sheet.svg"}, {"id": "mg-01", "category": "MOTION GRAPHICS", "row": 1, "isVideo": true, "title": "CHARACTER ANIMATION TEST 01", "year": "2026", "dimensions": "760x380px", "tools": ["After Effects", "Blender"], "description": "Prueba de actuación facial, timing y cámara dinámica.", "imageUrl": "./assets/placeholders/mg-reel-01.svg"}, {"id": "mg-02", "category": "MOTION GRAPHICS", "row": 2, "isVideo": true, "title": "KINETIC TYPOGRAPHY & HUD LOOP", "year": "2026", "dimensions": "760x380px", "tools": ["After Effects", "Illustrator"], "description": "Secuencia de gráficos en movimiento y retículas técnicas.", "imageUrl": "./assets/placeholders/mg-reel-02.svg"}, {"id": "mg-03", "category": "MOTION GRAPHICS", "row": 3, "isVideo": true, "title": "PARALLAX ENVIRONMENT MOTION", "year": "2025", "dimensions": "760x380px", "tools": ["After Effects", "Photoshop"], "description": "Proyección 2.5D de arte conceptual con partículas atmosféricas.", "imageUrl": "./assets/placeholders/mg-parallax.svg"}, {"id": "gd-01a", "category": "GRAPHIC DESIGN", "row": 1, "isVideo": false, "title": "EDITORIAL GRID // DARK", "year": "2026", "dimensions": "374x360px", "tools": ["Illustrator", "InDesign"], "description": "Sistema editorial sobre fondo oscuro.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "gd-01b", "category": "GRAPHIC DESIGN", "row": 1, "isVideo": false, "title": "EDITORIAL GRID // LIGHT", "year": "2026", "dimensions": "374x360px", "tools": ["Illustrator", "InDesign"], "description": "Sistema editorial sobre fondo claro.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "gd-02", "category": "GRAPHIC DESIGN", "row": 2, "isVideo": false, "title": "SCALING EFFORTLESSLY // POSTER", "year": "2026", "dimensions": "760x380px", "tools": ["Illustrator", "Photoshop"], "description": "Cartel tipográfico y dirección visual para campaña de estudio.", "imageUrl": "./assets/placeholders/gd-poster-02.svg"}, {"id": "gd-03", "category": "GRAPHIC DESIGN", "row": 3, "isVideo": false, "title": "STRAWY PHOENIX IDENTITY SPECIMEN", "year": "2025", "dimensions": "760x420px", "tools": ["Illustrator"], "description": "Construcción geométrica de logotipo y sistema monocromático.", "imageUrl": "./assets/placeholders/gd-identity-03.svg"}, {"id": "px-banner-01", "category": "PIXEL ART", "row": 1, "layoutRole": "banner", "isVideo": false, "title": "LOFT SANCTUARY // PIXEL ENVIRONMENT", "year": "2026", "dimensions": "760x360px", "tools": ["Aseprite"], "description": "Escenario pixel art panorámico con iluminación ambiental y proporción completa.", "imageUrl": "./assets/placeholders/px-banner.svg"}, {"id": "px-main-01", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-featured", "isVideo": false, "title": "PIXEL FACADE STUDY 01", "year": "2026", "dimensions": "374x374px", "tools": ["Aseprite"], "description": "Pieza principal de arquitectura pixel art alineada al bloque 3x3.", "imageUrl": "./assets/placeholders/px-main-01.svg"}, {"id": "px-mini-01", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 01", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #01 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-01.svg"}, {"id": "px-mini-02", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 02", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #02 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-02.svg"}, {"id": "px-mini-03", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 03", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #03 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-03.svg"}, {"id": "px-mini-04", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 04", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #04 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-04.svg"}, {"id": "px-mini-05", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 05", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #05 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-05.svg"}, {"id": "px-mini-06", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 06", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #06 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-06.svg"}, {"id": "px-mini-07", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 07", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #07 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-07.svg"}, {"id": "px-mini-08", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 08", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #08 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-08.svg"}, {"id": "px-mini-09", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 09", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #09 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-09.svg"}, {"id": "px-main-02", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-featured", "isVideo": false, "title": "PIXEL FACADE STUDY 02", "year": "2026", "dimensions": "374x374px", "tools": ["Aseprite"], "description": "Pieza principal de arquitectura pixel art alineada al bloque 3x3.", "imageUrl": "./assets/placeholders/px-main-02.svg"}, {"id": "px-mini-10", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 10", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #10 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-10.svg"}, {"id": "px-mini-11", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 11", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #11 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-11.svg"}, {"id": "px-mini-12", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 12", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #12 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-12.svg"}, {"id": "px-mini-13", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 13", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #13 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-13.svg"}, {"id": "px-mini-14", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 14", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #14 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-14.svg"}, {"id": "px-mini-15", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 15", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #15 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-15.svg"}, {"id": "px-mini-16", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 16", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #16 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-16.svg"}, {"id": "px-mini-17", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 17", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #17 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-17.svg"}, {"id": "px-mini-18", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "isVideo": false, "title": "TILE 18", "year": "2026", "dimensions": "120x120px", "tools": ["Aseprite"], "description": "Módulo sprite #18 en cuadrícula 3x3.", "imageUrl": "./assets/placeholders/px-mini-18.svg"}]};
+const FALLBACK_SITE_CONFIG = {"brand": {"name": "STRAWY PHOENIX", "logoUrl": "./assets/placeholders/logo-mark.svg", "logoSvg": "<svg class='brand-logo-svg' width='26' height='26' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'><rect x='1.5' y='1.5' width='29' height='29' fill='#FFFFFF' stroke='#FFFFFF' stroke-width='1.5'/><path d='M8 24L16 8L24 24H19.5L16 16.5L12.5 24H8Z' fill='#0A0A0A'/><circle cx='16' cy='22.5' r='2' fill='#0A0A0A'/></svg>"}, "web3forms": {"accessKey": "e3a9a07e-9f9a-4fb3-9ed5-d539337c17a1"}, "hero": {"title": "PORTFOLIO", "subtitle": "CONCEPT ARTIST // VISUAL DEVELOPMENT"}, "about": {"heading": "BEHIND THE VISUALS", "avatarUrl": "./assets/placeholders/avatar-concept.svg", "bio": "Concept Artist multidisciplinario enfocado en narrativa visual, diseño de entornos, personajes y desarrollo gráfico. Mi flujo de trabajo integra bloqueo 3D, pintura digital 2D, pixel art y motion graphics para dar vida a mundos con identidad propia.", "contactQuick": ["Email: contact@strawyphoenix.art", "Location: Remote / Worldwide"], "education": ["B.A. in Digital Art & Concept Design", "Specialized Workshop: Environment & Lighting"], "skills": ["Environment Concept Art", "Character & Prop Design", "3D Blockout & Hard-Surface", "Pixel Art & Sprite Animation", "Motion Graphics & Branding"], "software": ["BLENDER", "PHOTOSHOP", "ASEPRITE", "AFTER EFFECTS", "ILLUSTRATOR", "ZBRUSH"], "achievements": [{"title": "FEATURED ARTIST", "detail": "Concept Art Showcase 2025"}, {"title": "INDIE GAME CREDITS", "detail": "Lead Visual Developer"}, {"title": "ARTBOOK SELECTION", "detail": "Monochrome Worlds Vol. II"}], "experience": [{"role": "LEAD CONCEPT ARTIST — FREELANCE", "period": "2023 — PRESENT", "summary": "Desarrollo de key frames, diseño de personajes, escenarios y sistemas visuales para estudios independientes y proyectos audiovisuales."}, {"role": "VISUAL DEVELOPER & MOTION DESIGNER", "period": "2021 — 2023", "summary": "Creación de piezas de arte conceptual 2D/3D, animaciones HUD y dirección gráfica."}]}, "contact": {"subtitle": "Disponible para proyectos de Concept Art, ilustración, pixel art, motion graphics y diseño gráfico.", "email": "contact@strawyphoenix.art"}, "socials": [{"label": "ARTSTATION", "url": "https://www.artstation.com"}, {"label": "BEHANCE", "url": "https://www.behance.net"}, {"label": "INSTAGRAM", "url": "https://www.instagram.com"}, {"label": "LINKEDIN", "url": "https://www.linkedin.com"}]};
+const FALLBACK_PROJECTS_DATA = {"projects": [{"id": "3d-01", "category": "3D ART", "row": 1, "mediaType": "image", "title": "CHARACTER SCULPT & LOOKDEV STUDY", "year": "2026", "dimensions": "760x400px", "tools": ["Blender", "ZBrush", "Cycles"], "description": "Estudio de expresión facial, iluminación cinematográfica y shaders estilizados en 3D.", "imageUrl": "./assets/placeholders/3d-character-reel.svg"}, {"id": "3d-02a", "category": "3D ART", "row": 2, "mediaType": "image", "title": "FINAL VALUE PASS", "year": "2026", "dimensions": "374x360px", "tools": ["Blender", "Octane"], "description": "Pase de iluminación atmosférica final en escala de grises.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "3d-02b", "category": "3D ART", "row": 2, "mediaType": "image", "title": "CLAY BLOCKOUT", "year": "2026", "dimensions": "374x360px", "tools": ["Blender"], "description": "Geometría base en arcilla gris sin texturas.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "3d-03", "category": "3D ART", "row": 3, "mediaType": "image", "title": "INTERIOR STUDIO // SCALING EFFORTLESSLY", "year": "2025", "dimensions": "760x380px", "tools": ["Blender", "Photoshop"], "description": "Composición arquitectónica interior con enfoque en escala modular y narrativa ambiental.", "imageUrl": "./assets/placeholders/3d-interior-study.svg"}, {"id": "2d-01a", "category": "2D ART", "row": 1, "mediaType": "image", "title": "URBAN DUSK // VALUE STUDY", "year": "2026", "dimensions": "374x360px", "tools": ["Photoshop"], "description": "Estudio tonal de fachada urbana.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "2d-01b", "category": "2D ART", "row": 1, "mediaType": "image", "title": "URBAN DUSK // LINE & STRUCTURE", "year": "2026", "dimensions": "374x360px", "tools": ["Photoshop"], "description": "Construcción estructural y valores claros.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "2d-02", "category": "2D ART", "row": 2, "mediaType": "image", "title": "ATELIER CONCEPT // SCALING EFFORTLESSLY", "year": "2026", "dimensions": "760x380px", "tools": ["Photoshop"], "description": "Diseño de entorno interior con perspectiva de dos puntos.", "imageUrl": "./assets/placeholders/2d-atelier-concept.svg"}, {"id": "2d-03", "category": "2D ART", "row": 3, "mediaType": "image", "title": "CHARACTER & PROPS TURNAROUND", "year": "2025", "dimensions": "760x420px", "tools": ["Photoshop"], "description": "Hoja de personaje y accesorios ocupando el ancho proporcional completo.", "imageUrl": "./assets/placeholders/2d-character-sheet.svg"}, {"id": "mg-01", "category": "MOTION GRAPHICS", "row": 1, "mediaType": "video", "videoType": "mp4", "videoUrl": "./assets/videos/sample-motion-01.mp4", "posterUrl": "./assets/placeholders/mg-reel-01.svg", "imageUrl": "./assets/placeholders/mg-reel-01.svg", "title": "CHARACTER ANIMATION TEST 01", "year": "2026", "dimensions": "1920x1080 // 60FPS", "tools": ["After Effects", "Blender"], "description": "Prueba de actuación facial, timing y cámara dinámica."}, {"id": "mg-02", "category": "MOTION GRAPHICS", "row": 2, "mediaType": "video", "videoType": "mp4", "videoUrl": "./assets/videos/sample-motion-02.mp4", "posterUrl": "./assets/placeholders/mg-reel-02.svg", "imageUrl": "./assets/placeholders/mg-reel-02.svg", "title": "KINETIC TYPOGRAPHY & HUD LOOP", "year": "2026", "dimensions": "1920x1080 // LOOP", "tools": ["After Effects", "Illustrator"], "description": "Secuencia de gráficos en movimiento y retículas técnicas."}, {"id": "mg-03", "category": "MOTION GRAPHICS", "row": 3, "mediaType": "video", "videoType": "youtube", "videoUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ", "posterUrl": "./assets/placeholders/mg-parallax.svg", "imageUrl": "./assets/placeholders/mg-parallax.svg", "title": "PARALLAX ENVIRONMENT MOTION REEL", "year": "2025", "dimensions": "1920x1080 // YOUTUBE", "tools": ["After Effects", "Photoshop"], "description": "Proyección 2.5D de arte conceptual con partículas atmosféricas."}, {"id": "gd-01a", "category": "GRAPHIC DESIGN", "row": 1, "mediaType": "image", "title": "EDITORIAL GRID // DARK", "year": "2026", "dimensions": "374x360px", "tools": ["Illustrator", "InDesign"], "description": "Sistema editorial sobre fondo oscuro.", "imageUrl": "./assets/placeholders/split-final-value.svg"}, {"id": "gd-01b", "category": "GRAPHIC DESIGN", "row": 1, "mediaType": "image", "title": "EDITORIAL GRID // LIGHT", "year": "2026", "dimensions": "374x360px", "tools": ["Illustrator", "InDesign"], "description": "Sistema editorial sobre fondo claro.", "imageUrl": "./assets/placeholders/split-clay-blockout.svg"}, {"id": "gd-02", "category": "GRAPHIC DESIGN", "row": 2, "mediaType": "image", "title": "SCALING EFFORTLESSLY // POSTER", "year": "2026", "dimensions": "760x380px", "tools": ["Illustrator", "Photoshop"], "description": "Cartel tipográfico y dirección visual para campaña de estudio.", "imageUrl": "./assets/placeholders/gd-poster-02.svg"}, {"id": "gd-03", "category": "GRAPHIC DESIGN", "row": 3, "mediaType": "image", "title": "STRAWY PHOENIX IDENTITY SPECIMEN", "year": "2025", "dimensions": "760x420px", "tools": ["Illustrator"], "description": "Construcción geométrica de logotipo y sistema monocromático.", "imageUrl": "./assets/placeholders/gd-identity-03.svg"}, {"id": "px-banner-01", "category": "PIXEL ART", "row": 1, "layoutRole": "banner", "mediaType": "gif", "title": "LOFT SANCTUARY // ANIMATED PIXEL SCENE", "year": "2026", "dimensions": "760x360px // GIF", "tools": ["Aseprite"], "description": "Escenario pixel art animado en bucle continuo.", "imageUrl": "./assets/gifs/px-banner.gif"}, {"id": "px-main-01", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-featured", "mediaType": "gif", "title": "PIXEL FACADE LOOP 01", "year": "2026", "dimensions": "374x374px // GIF", "tools": ["Aseprite"], "description": "Pieza principal animada en GIF alineada al bloque 3x3.", "imageUrl": "./assets/gifs/px-main-01.gif"}, {"id": "px-mini-01", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 01", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #01 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-01.gif"}, {"id": "px-mini-02", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 02", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #02 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-02.gif"}, {"id": "px-mini-03", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 03", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #03 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-03.gif"}, {"id": "px-mini-04", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 04", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #04 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-04.gif"}, {"id": "px-mini-05", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 05", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #05 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-05.gif"}, {"id": "px-mini-06", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 06", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #06 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-06.gif"}, {"id": "px-mini-07", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 07", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #07 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-07.gif"}, {"id": "px-mini-08", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 08", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #08 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-08.gif"}, {"id": "px-mini-09", "category": "PIXEL ART", "row": 2, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 09", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #09 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-09.gif"}, {"id": "px-main-02", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-featured", "mediaType": "gif", "title": "PIXEL FACADE LOOP 02", "year": "2026", "dimensions": "374x374px // GIF", "tools": ["Aseprite"], "description": "Pieza principal animada en GIF alineada al bloque 3x3.", "imageUrl": "./assets/gifs/px-main-02.gif"}, {"id": "px-mini-10", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 10", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #10 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-10.gif"}, {"id": "px-mini-11", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 11", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #11 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-11.gif"}, {"id": "px-mini-12", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 12", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #12 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-12.gif"}, {"id": "px-mini-13", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 13", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #13 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-13.gif"}, {"id": "px-mini-14", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 14", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #14 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-14.gif"}, {"id": "px-mini-15", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 15", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #15 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-15.gif"}, {"id": "px-mini-16", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 16", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #16 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-16.gif"}, {"id": "px-mini-17", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 17", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #17 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-17.gif"}, {"id": "px-mini-18", "category": "PIXEL ART", "row": 3, "layoutRole": "pixel-mini", "mediaType": "gif", "title": "ANIMATED SPRITE TILE 18", "year": "2026", "dimensions": "120x120px // GIF", "tools": ["Aseprite"], "description": "Módulo sprite GIF animado #18 en cuadrícula 3x3.", "imageUrl": "./assets/gifs/px-mini-18.gif"}]};
 
 class HttpClient {
   static async get(url) {
     const response = await fetch(url);
     if (!response.ok) throw new Error(`HTTP GET ${response.status}`);
-    return response.json();
-  }
-
-  static async post(url, payload) {
-    const response = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload)
-    });
-    if (!response.ok) throw new Error(`HTTP POST ${response.status}`);
     return response.json();
   }
 }
@@ -58,17 +47,6 @@ class SiteService {
     }
     const cfg = await this.getSiteConfig();
     return cfg.brand;
-  }
-
-  static async submitContactForm(payload) {
-    if (API_CONFIG.USE_MOCK_DATA) {
-      await new Promise((r) => setTimeout(r, 350));
-      return {
-        status: "ok",
-        message: "TRANSMISSION RECEIVED // STRAWY PHOENIX WILL RESPOND SHORTLY."
-      };
-    }
-    return HttpClient.post(`${API_CONFIG.BASE_URL}${API_CONFIG.ENDPOINTS.CONTACT}`, payload);
   }
 }
 
@@ -243,6 +221,12 @@ async function renderFooter() {
   `;
 }
 
+/**
+ * Renders:
+ * - MOTION GRAPHICS (mediaType === 'video'): video preview + play icon
+ * - PIXEL ART (mediaType === 'gif' or image): crisp animated GIFs (no video play icon)
+ * - 3D ART / 2D ART / GRAPHIC DESIGN: static images (no video play icon)
+ */
 function createProjectCard(project, onSelect, extraClass = "") {
   const card = document.createElement("article");
   card.className = `project-card ${extraClass}`.trim();
@@ -250,19 +234,60 @@ function createProjectCard(project, onSelect, extraClass = "") {
   card.setAttribute("role", "button");
   card.setAttribute("aria-label", `Ver ${project.title}`);
 
-  const isPixel = project.category.toUpperCase() === "PIXEL ART";
-  const playHtml = project.isVideo ? `<span class="play-indicator" aria-hidden="true">&#9654;</span>` : "";
+  const categoryUpper = project.category.toUpperCase();
+  const isPixel = categoryUpper === "PIXEL ART";
+  const isMotionVideo = categoryUpper === "MOTION GRAPHICS" && project.mediaType === "video";
 
-  card.innerHTML = `
-    <div class="project-media-wrap">
+  let mediaContentHtml = "";
+
+  if (isMotionVideo && project.videoType === "mp4" && project.videoUrl) {
+    mediaContentHtml = `
+      <video
+        class="project-video-preview"
+        src="${project.videoUrl}"
+        poster="${project.posterUrl || project.imageUrl}"
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      ></video>
+      <span class="play-indicator" aria-hidden="true">&#9654;</span>
+      <span class="video-badge-tag">VIDEO</span>
+    `;
+  } else if (isMotionVideo) {
+    mediaContentHtml = `
+      <img
+        src="${project.posterUrl || project.imageUrl}"
+        alt="${project.title}"
+        class="project-image"
+      />
+      <span class="play-indicator" aria-hidden="true">&#9654;</span>
+      <span class="video-badge-tag">${(project.videoType || "VIDEO").toUpperCase()}</span>
+    `;
+  } else {
+    mediaContentHtml = `
       <img
         src="${project.imageUrl}"
         alt="${project.title}"
         class="project-image ${isPixel ? "pixel-crisp" : ""}"
       />
-      ${playHtml}
-    </div>
-  `;
+    `;
+  }
+
+  card.innerHTML = `<div class="project-media-wrap">${mediaContentHtml}</div>`;
+
+  if (isMotionVideo && project.videoType === "mp4") {
+    const videoEl = card.querySelector("video");
+    if (videoEl) {
+      card.addEventListener("mouseenter", () => {
+        videoEl.play().catch(() => {});
+      });
+      card.addEventListener("mouseleave", () => {
+        videoEl.pause();
+        videoEl.currentTime = 0;
+      });
+    }
+  }
 
   const openFn = () => onSelect(project);
   card.addEventListener("click", openFn);
@@ -289,8 +314,41 @@ class LightboxModal {
 
   open(project) {
     if (!this.modal) return;
-    const isPixel = project.category.toUpperCase() === "PIXEL ART";
+    const categoryUpper = project.category.toUpperCase();
+    const isPixel = categoryUpper === "PIXEL ART";
+    const isMotionVideo = categoryUpper === "MOTION GRAPHICS" && project.mediaType === "video";
     const tools = Array.isArray(project.tools) ? project.tools.join(" / ") : "";
+
+    let viewerHtml = "";
+    if (isMotionVideo && project.videoType === "mp4" && project.videoUrl) {
+      viewerHtml = `
+        <video
+          src="${project.videoUrl}"
+          poster="${project.posterUrl || project.imageUrl}"
+          class="modal-artwork"
+          controls
+          autoplay
+          loop
+          playsinline
+        ></video>
+      `;
+    } else if (isMotionVideo && (project.videoType === "youtube" || project.videoType === "vimeo") && project.videoUrl) {
+      viewerHtml = `
+        <div class="modal-video-embed-wrap">
+          <iframe
+            src="${project.videoUrl}"
+            title="${project.title}"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      `;
+    } else {
+      viewerHtml = `
+        <img src="${project.imageUrl}" alt="${project.title}" class="modal-artwork ${isPixel ? "pixel-crisp" : ""}" />
+      `;
+    }
+
     this.modal.innerHTML = `
       <div class="modal-dialog">
         <div class="modal-topbar">
@@ -298,14 +356,14 @@ class LightboxModal {
           <button type="button" class="modal-close" id="modal-close-btn">CLOSE [ESC]</button>
         </div>
         <div class="modal-body">
-          <img src="${project.imageUrl}" alt="${project.title}" class="modal-artwork ${isPixel ? "pixel-crisp" : ""}" />
+          ${viewerHtml}
           <div class="modal-details">
             <div>
               <h2 class="modal-title">${project.title}</h2>
               <p class="modal-desc">${project.description || ""}</p>
             </div>
             <div class="modal-specs">
-              <div>SIZE: ${project.dimensions || "INTRINSIC"}</div>
+              <div>SPECS: ${project.dimensions || "INTRINSIC"}</div>
               <div>TOOLS: ${tools}</div>
             </div>
           </div>
@@ -319,6 +377,8 @@ class LightboxModal {
 
   close() {
     if (!this.modal) return;
+    this.modal.querySelectorAll("video").forEach((v) => v.pause());
+    this.modal.querySelectorAll("iframe").forEach((f) => { f.src = ""; });
     this.modal.classList.remove("open");
     this.modal.setAttribute("aria-hidden", "true");
   }

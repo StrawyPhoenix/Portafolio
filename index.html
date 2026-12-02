@@ -35,7 +35,7 @@
       </nav>
     </section>
 
-    <!-- Single General Category/Project Heading ABOVE the Gallery (Static, no scramble animation) -->
+    <!-- Single General Category/Project Heading ABOVE the Gallery -->
     <div id="category-general-header" class="category-general-header">
       <h2 id="active-category-title" class="active-category-title">3D ART</h2>
     </div>
@@ -43,11 +43,14 @@
     <!-- Dynamic Category Gallery Container -->
     <section id="gallery-stage" class="gallery-stage" aria-live="polite"></section>
 
-    <!-- Bottom Embedded Contact Block (Always visible across all tabs including 3D ART) -->
+    <!-- Bottom Embedded Contact Block with Web3Forms Free Security (Honeypot + hCaptcha) -->
     <section id="inline-contact-section" class="inline-contact-section">
       <div class="inline-contact-inner">
         <h2 class="inline-contact-title">CONTACT</h2>
         <form id="inline-contact-form" class="inline-contact-form" novalidate>
+          <!-- Web3Forms Free Plan Honeypot Spam Protection -->
+          <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
+
           <div class="inline-field">
             <label for="inline-name">NAME</label>
             <input type="text" id="inline-name" name="name" placeholder="Your name" required />
@@ -60,6 +63,10 @@
             <label for="inline-message">MESSAGE</label>
             <textarea id="inline-message" name="message" rows="3" placeholder="Project details..." required></textarea>
           </div>
+
+          <!-- Web3Forms Free Plan hCaptcha Widget -->
+          <div class="h-captcha" data-captcha="true" data-theme="light"></div>
+
           <button type="submit" class="btn-solid-black">SEND</button>
           <p id="inline-form-feedback" class="form-feedback" role="status"></p>
         </form>
@@ -67,12 +74,15 @@
     </section>
   </main>
 
-  <!-- Fullscreen Inspection Modal -->
+  <!-- Fullscreen Inspection Modal (Images, GIFs & Videos) -->
   <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true"></div>
 
   <!-- Global Black Footer -->
   <footer id="global-footer" class="site-footer"></footer>
 
+  <!-- Web3Forms Official Client Script -->
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="js/services/web3forms-service.js"></script>
   <script src="js/app-bundle.js"></script>
   <script src="js/pages/home.js"></script>
 </body>

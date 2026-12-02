@@ -1,5 +1,6 @@
-# STRAWY PHOENIX — Portfolio Web (v7)
+# STRAWY PHOENIX — Portfolio Web (v10 — Full Package)
 
-## Ajustes Aplicados
-- **Sección CONTACT restaurada en 3D ART:** El formulario de contacto inferior vuelve a mostrarse al final de la pestaña `3D ART` y en todas las categorías.
-- **Título de proyecto estático:** Se eliminó la animación scramble de caracteres en el título general del proyecto (`#active-category-title`).
+## Contenido Completo
+- **Pixel Art con GIFs animados (`assets/gifs/` + `data/projects.json`):** Tanto las piezas destacadas como cada mosaico de las cuadrículas 3x3 reproducen GIFs animados de forma fluida sin icono de video.
+- **Motion Graphics con Video (`assets/videos/` + `data/projects.json`):** Vista previa al pasar el cursor en videos `.mp4` y reproductor completo en el modal (soporta `.mp4`, YouTube y Vimeo).
+- **Web3Forms activo:** Integrado con la Access Key proporcionada, protección *honeypot* y **hCaptcha**.
