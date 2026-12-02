@@ -183,7 +183,7 @@
         "InDesign"
       ],
       "description": "Sistema editorial sobre fondo oscuro.",
-      "imageUrl": "./assets/placeholders/split-final-value.svg"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_B.png"
     },
     {
       "id": "gd-01b",
@@ -198,7 +198,7 @@
         "InDesign"
       ],
       "description": "Sistema editorial sobre fondo claro.",
-      "imageUrl": "./assets/placeholders/split-clay-blockout.svg"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_JJ_B.png"
     },
     {
       "id": "gd-02",
@@ -213,7 +213,7 @@
         "Photoshop"
       ],
       "description": "Cartel tipográfico y dirección visual para campaña de estudio.",
-      "imageUrl": "./assets/placeholders/gd-poster-02.svg"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/YJJ_Marcelo_B.png"
     },
     {
       "id": "gd-03",
@@ -227,7 +227,7 @@
         "Illustrator"
       ],
       "description": "Construcción geométrica de logotipo y sistema monocromático.",
-      "imageUrl": "./assets/placeholders/gd-identity-03.svg"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_Standard_B.png"
     },
     {
       "id": "px-banner-01",
@@ -242,7 +242,7 @@
         "Aseprite"
       ],
       "description": "Escenario pixel art animado en bucle continuo.",
-      "imageUrl": "./assets/gifs/px-banner.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/LogoCarnePrimalRace.png"
     },
     {
       "id": "px-main-01",
@@ -257,7 +257,7 @@
         "Aseprite"
       ],
       "description": "Pieza principal animada en GIF alineada al bloque 3x3.",
-      "imageUrl": "./assets/gifs/px-main-01.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20walk.gif"
     },
     {
       "id": "px-mini-01",
@@ -272,7 +272,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #01 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-01.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20atontado.gif"
     },
     {
       "id": "px-mini-02",
@@ -287,7 +287,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #02 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-02.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20llorando.gif"
     },
     {
       "id": "px-mini-03",
@@ -407,7 +407,7 @@
         "Aseprite"
       ],
       "description": "Pieza principal animada en GIF alineada al bloque 3x3.",
-      "imageUrl": "./assets/gifs/px-main-02.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20walk.gif"
     },
     {
       "id": "px-mini-10",
