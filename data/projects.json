@@ -302,7 +302,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #03 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-03.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20lleno.gif"
     },
     {
       "id": "px-mini-04",
@@ -317,7 +317,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #04 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-04.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20golpe.gif"
     },
     {
       "id": "px-mini-05",
@@ -332,7 +332,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #05 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-05.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Cav%201%20golpe%20coco%20madera.gif"
     },
     {
       "id": "px-mini-06",
@@ -347,7 +347,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #06 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-06.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20idle.gif"
     },
     {
       "id": "px-mini-07",
@@ -377,7 +377,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #08 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-08.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Cavernicola1Mexico.png"
     },
     {
       "id": "px-mini-09",
@@ -422,7 +422,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #10 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-10.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20atontado.gif"
     },
     {
       "id": "px-mini-11",
@@ -437,7 +437,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #11 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-11.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20llorando.gif"
     },
     {
       "id": "px-mini-12",
@@ -452,7 +452,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #12 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-12.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20lleno%20.gif"
     },
     {
       "id": "px-mini-13",
@@ -467,7 +467,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #13 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-13.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20golpe.gif"
     },
     {
       "id": "px-mini-14",
@@ -482,7 +482,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #14 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-14.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Cav%202%20golpe%20coco%20madera.gif"
     },
     {
       "id": "px-mini-15",
@@ -497,7 +497,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #15 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-15.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20idle.gif"
     },
     {
       "id": "px-mini-16",
@@ -527,7 +527,7 @@
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #17 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-17.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Cavernicola2Mexico.png"
     },
     {
       "id": "px-mini-18",
