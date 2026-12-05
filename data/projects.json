@@ -5,15 +5,15 @@
       "category": "3D ART",
       "row": 1,
       "mediaType": "image",
-      "title": "CHARACTER SCULPT & LOOKDEV STUDY",
+      "title": "CHARACTER SCULPT, Cortana ",
       "year": "2026",
-      "dimensions": "760x400px",
+      "dimensions": "1920x1080px",
       "tools": [
         "Blender",
         "ZBrush",
         "Cycles"
       ],
-      "description": "Estudio de expresión facial, iluminación cinematográfica y shaders estilizados en 3D.",
+      "description": "Estudio del cuerpo humano, fanart de Cortana de Halo",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/strawyphoenix_cortana_color.jpg"
     },
     {
@@ -21,14 +21,14 @@
       "category": "3D ART",
       "row": 2,
       "mediaType": "image",
-      "title": "FINAL VALUE PASS",
+      "title": "3D MODEL",
       "year": "2026",
-      "dimensions": "374x360px",
+      "dimensions": "1080x1080px",
       "tools": [
         "Blender",
         "Octane"
       ],
-      "description": "Pase de iluminación atmosférica final en escala de grises.",
+      "description": "Prop de Extintor para Out of line",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Extintor_Render1.png"
     },
     {
@@ -36,13 +36,13 @@
       "category": "3D ART",
       "row": 2,
       "mediaType": "image",
-      "title": "CLAY BLOCKOUT",
+      "title": "3D MODEL",
       "year": "2026",
-      "dimensions": "374x360px",
+      "dimensions": "1080X1080px",
       "tools": [
         "Blender"
       ],
-      "description": "Geometría base en arcilla gris sin texturas.",
+      "description": "Prop de lámpara de pared para Out of line",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Luz_Render1.png"
     },
     {
@@ -57,7 +57,7 @@
         "Blender",
         "Photoshop"
       ],
-      "description": "Composición arquitectónica interior con enfoque en escala modular y narrativa ambiental.",
+      "description": "Fanart 3D, escultura de arma de halo",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Halo_needler_4color.png"
     },
     {
@@ -65,13 +65,13 @@
       "category": "2D ART",
       "row": 1,
       "mediaType": "image",
-      "title": "URBAN DUSK // VALUE STUDY",
+      "title": "Yae Miko fanart",
       "year": "2026",
-      "dimensions": "374x360px",
+      "dimensions": "1080x1920px",
       "tools": [
         "Photoshop"
       ],
-      "description": "Estudio tonal de fachada urbana.",
+      "description": "Fanart de Yae Miko de Genshin Impact",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/yae%20miko_Isa.jpg"
     },
     {
@@ -79,13 +79,13 @@
       "category": "2D ART",
       "row": 1,
       "mediaType": "image",
-      "title": "URBAN DUSK // LINE & STRUCTURE",
+      "title": "Miedo a lo desconocido",
       "year": "2026",
-      "dimensions": "374x360px",
+      "dimensions": "1080x1080px",
       "tools": [
         "Photoshop"
       ],
-      "description": "Construcción estructural y valores claros.",
+      "description": "Representación de miedo a lo desconocido",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/PARCIAL%204%20Teoria%20de%20la%20imagen%20final.png"
     },
     {
@@ -93,9 +93,9 @@
       "category": "2D ART",
       "row": 2,
       "mediaType": "image",
-      "title": "ATELIER CONCEPT // SCALING EFFORTLESSLY",
+      "title": "ATELIER CONCEPT // Horno apagado",
       "year": "2026",
-      "dimensions": "760x380px",
+      "dimensions": "1920x1080px",
       "tools": [
         "Photoshop"
       ],
@@ -107,13 +107,13 @@
       "category": "2D ART",
       "row": 3,
       "mediaType": "image",
-      "title": "CHARACTER & PROPS TURNAROUND",
+      "title": "ATELIER CONCEPT // Horno prendido",
       "year": "2025",
-      "dimensions": "760x420px",
+      "dimensions": "1920x1080px",
       "tools": [
         "Photoshop"
       ],
-      "description": "Hoja de personaje y accesorios ocupando el ancho proporcional completo.",
+      "description": "Diseño de entorno interior con perspectiva de dos puntos.",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/TiendaPociones_HornoPrendido.png"
     },
     {
@@ -132,7 +132,7 @@
         "After Effects",
         "Illustrator"
       ],
-      "description": "Prueba de actuación facial, timing y cámara dinámica."
+      "description": "Logo sting, introduccion al canal"
     },
     {
       "id": "mg-02",
@@ -150,7 +150,7 @@
         "After Effects",
         "Illustrator"
       ],
-      "description": "Secuencia de gráficos en movimiento y retículas técnicas."
+      "description": "Sección para añadir instrucciones e ingredientes"
     },
     {
       "id": "mg-03",
@@ -168,21 +168,21 @@
         "After Effects"
         
       ],
-      "description": "Proyección 2.5D de arte conceptual con partículas atmosféricas."
+      "description": "Cortina para cambio de escena"
     },
     {
       "id": "gd-01a",
       "category": "GRAPHIC DESIGN",
       "row": 1,
       "mediaType": "image",
-      "title": "EDITORIAL GRID // DARK",
+      "title": "Mitsudomo",
       "year": "2026",
       "dimensions": "374x360px",
       "tools": [
         "Illustrator",
         "InDesign"
       ],
-      "description": "Sistema editorial sobre fondo oscuro.",
+      "description": "Forma principal de logo para Yuen Jiujitsu",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_B.png"
     },
     {
@@ -190,14 +190,14 @@
       "category": "GRAPHIC DESIGN",
       "row": 1,
       "mediaType": "image",
-      "title": "EDITORIAL GRID // LIGHT",
+      "title": "Yuen Jiu jitsu",
       "year": "2026",
       "dimensions": "374x360px",
       "tools": [
         "Illustrator",
         "InDesign"
       ],
-      "description": "Sistema editorial sobre fondo claro.",
+      "description": "Forma del logo y kanji de Yuen JJiuJitsu",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_JJ_B.png"
     },
     {
@@ -205,14 +205,14 @@
       "category": "GRAPHIC DESIGN",
       "row": 2,
       "mediaType": "image",
-      "title": "SCALING EFFORTLESSLY // POSTER",
+      "title": "Logo Marcelo",
       "year": "2026",
       "dimensions": "760x380px",
       "tools": [
         "Illustrator",
         "Photoshop"
       ],
-      "description": "Cartel tipográfico y dirección visual para campaña de estudio.",
+      "description": "Logo Horizontal de Yuen JiuJitsu",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/YJJ_Marcelo_B.png"
     },
     {
@@ -220,13 +220,13 @@
       "category": "GRAPHIC DESIGN",
       "row": 3,
       "mediaType": "image",
-      "title": "STRAWY PHOENIX IDENTITY SPECIMEN",
+      "title": "Standard 1",
       "year": "2025",
       "dimensions": "760x420px",
       "tools": [
         "Illustrator"
       ],
-      "description": "Construcción geométrica de logotipo y sistema monocromático.",
+      "description": "Logo de Yuen JiuJJitsu con Kanji de Yuen",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/Yuen_Standard_B.png"
     },
     {
@@ -235,13 +235,13 @@
       "row": 1,
       "layoutRole": "banner",
       "mediaType": "gif",
-      "title": "LOFT SANCTUARY // ANIMATED PIXEL SCENE",
+      "title": "Logo Primal Race",
       "year": "2026",
       "dimensions": "760x360px // GIF",
       "tools": [
         "Aseprite"
       ],
-      "description": "Escenario pixel art animado en bucle continuo.",
+      "description": "Logo distintivo del videojuego Primal race",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/LogoCarnePrimalRace.png"
     },
     {
@@ -250,13 +250,13 @@
       "row": 2,
       "layoutRole": "pixel-featured",
       "mediaType": "gif",
-      "title": "PIXEL FACADE LOOP 01",
+      "title": "Bonk walk",
       "year": "2026",
       "dimensions": "374x374px // GIF",
       "tools": [
         "Aseprite"
       ],
-      "description": "Pieza principal animada en GIF alineada al bloque 3x3.",
+      "description": "Animacion de caminata",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20walk.gif"
     },
     {
@@ -265,7 +265,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 01",
+      "title": "Bonk atontado",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -280,7 +280,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 02",
+      "title": "Bonk llorando",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -295,7 +295,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 03",
+      "title": "Bonk lleno",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -310,7 +310,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 04",
+      "title": "Bonk golpe",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -325,7 +325,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 05",
+      "title": "Bonk cabeza coco golpe",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -340,7 +340,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 06",
+      "title": "Bonk idle",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -355,14 +355,14 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 07",
+      "title": "-",
       "year": "2026",
-      "dimensions": "120x120px // GIF",
+      "dimensions": "-",
       "tools": [
         "Aseprite"
       ],
-      "description": "Módulo sprite GIF animado #07 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-07.gif"
+      "description": "-",
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/white_image.png"
     },
     {
       "id": "px-mini-08",
@@ -370,7 +370,7 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 08",
+      "title": "Bonk Mexico",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -385,14 +385,14 @@
       "row": 2,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 09",
+      "title": "-",
       "year": "2026",
-      "dimensions": "120x120px // GIF",
+      "dimensions": "-",
       "tools": [
         "Aseprite"
       ],
-      "description": "Módulo sprite GIF animado #09 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-09.gif"
+      "description": "-",
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/white_image.png"
     },
     {
       "id": "px-main-02",
@@ -400,13 +400,13 @@
       "row": 3,
       "layoutRole": "pixel-featured",
       "mediaType": "gif",
-      "title": "PIXEL FACADE LOOP 02",
+      "title": "Tonk walk",
       "year": "2026",
       "dimensions": "374x374px // GIF",
       "tools": [
         "Aseprite"
       ],
-      "description": "Pieza principal animada en GIF alineada al bloque 3x3.",
+      "description": "Animacion de caminata",
       "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20walk.gif"
     },
     {
@@ -415,7 +415,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 10",
+      "title": "Tonk atontado",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -430,14 +430,14 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 11",
+      "title": "Tonk llorando",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
         "Aseprite"
       ],
       "description": "Módulo sprite GIF animado #11 en cuadrícula 3x3.",
-      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%201%20llorando.gif"
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/cavernicola%202%20llorando.gif"
     },
     {
       "id": "px-mini-12",
@@ -445,7 +445,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 12",
+      "title": "Tonk lleno",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -460,7 +460,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 13",
+      "title": "Tonk golpe",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -475,7 +475,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 14",
+      "title": "Tonk cabeza coco golpe",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -490,7 +490,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 15",
+      "title": "Tonk idle",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -505,14 +505,14 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 16",
+      "title": "-",
       "year": "2026",
-      "dimensions": "120x120px // GIF",
+      "dimensions": "-",
       "tools": [
         "Aseprite"
       ],
-      "description": "Módulo sprite GIF animado #16 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-16.gif"
+      "description": "-",
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/white_image.png"
     },
     {
       "id": "px-mini-17",
@@ -520,7 +520,7 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 17",
+      "title": "Tonk Mexico",
       "year": "2026",
       "dimensions": "120x120px // GIF",
       "tools": [
@@ -535,14 +535,14 @@
       "row": 3,
       "layoutRole": "pixel-mini",
       "mediaType": "gif",
-      "title": "ANIMATED SPRITE TILE 18",
+      "title": "-",
       "year": "2026",
-      "dimensions": "120x120px // GIF",
+      "dimensions": "-",
       "tools": [
         "Aseprite"
       ],
-      "description": "Módulo sprite GIF animado #18 en cuadrícula 3x3.",
-      "imageUrl": "./assets/gifs/px-mini-18.gif"
+      "description": "-",
+      "imageUrl": "https://pvqnlcdfrzhqwyeqtaek.supabase.co/storage/v1/object/public/Portafolio/white_image.png"
     }
   ]
 }
